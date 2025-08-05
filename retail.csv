@@ -1,0 +1,11 @@
+product,quantity,price,timestamp,store
+Laptop,2,50000,2024-06-01T10:00:00,Chennai
+Mobile,5,15000,2024-06-01T11:00:00,Bangalore
+Headphones,10,1500,2024-06-01T12:30:00,Mumbai
+Laptop,1,52000,2024-06-02T09:00:00,Delhi
+Tablet,3,25000,2024-06-02T10:15:00,Chennai
+Mobile,4,14500,2024-06-03T14:00:00,Bangalore
+Monitor,2,12000,2024-06-03T15:00:00,Hyderabad
+Keyboard,5,1200,2024-06-04T16:45:00,Chennai
+Mouse,8,800,2024-06-04T17:30:00,Bangalore
+Laptop,3,51000,2024-06-05T10:30:00,Mumbai
